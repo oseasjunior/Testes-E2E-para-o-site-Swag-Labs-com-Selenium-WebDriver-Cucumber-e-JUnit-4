@@ -30,7 +30,7 @@ mvn -version
 Abra o terminal na pasta que contém o `pom.xml`:
 
 ```bash
-cd testes-selenium-cucumber-swaglabs
+cd "pasta do projeto"
 mvn test
 ```
 
